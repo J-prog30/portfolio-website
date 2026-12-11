@@ -1,0 +1,30 @@
+JONATHAN CELIS
+Software Engineer Portfolio
+
+CONTACT
+Email: [Add your email address]
+LinkedIn: [Add your LinkedIn profile URL]
+GitHub: https://github.com/J-prog30
+
+SUMMARY
+U.S. Army veteran building a foundation in software development. Interested in
+creating useful, accessible web experiences and continuing to grow through
+hands-on practice.
+
+TECHNICAL SKILLS
+Current skills: HTML, CSS, JavaScript, React
+Currently learning: Python, MySQL
+
+EXPERIENCE
+U.S. Army Veteran
+Military service | [Add service dates]
+[Add your role and verified responsibilities or accomplishments.]
+
+PROJECTS
+[Add a completed project, a short description, technologies, GitHub URL, and
+live demo URL. Do not list projects that are not complete.]
+
+CERTIFICATIONS
+[Add programming certifications you have earned, including issuer and date.]
+
+Replace bracketed prompts with accurate details before sharing this template.
